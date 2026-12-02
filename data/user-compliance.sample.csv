@@ -1,0 +1,4 @@
+Title,UserEmail,MfaRegistered,SecurityTrainingDone,ManagerApproval,DeviceCompliant
+Alex Souza,alex.souza@contoso.example,Yes,Yes,No,Yes
+Bruna Alves,bruna.alves@contoso.example,Yes,No,Yes,Yes
+Carlos Nunes,carlos.nunes@contoso.example,No,Yes,Yes,No

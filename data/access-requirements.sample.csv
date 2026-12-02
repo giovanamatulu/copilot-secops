@@ -1,0 +1,13 @@
+Title,ResourceKey,ResourceName,RequirementKey,Mandatory,HowToFulfil
+Multi-factor authentication registered,FINANCE,Finance System,MFA,Yes,Register MFA in your account security settings.
+Security awareness training completed,FINANCE,Finance System,TRAINING,Yes,Complete the annual training in the learning platform.
+Manager approval,FINANCE,Finance System,MANAGER_APPROVAL,Yes,Ask your manager to approve the request.
+Compliant device,FINANCE,Finance System,DEVICE_COMPLIANT,Yes,Enroll the device and resolve compliance issues.
+Multi-factor authentication registered,DATAWH,Data Warehouse,MFA,Yes,Register MFA in your account security settings.
+Security awareness training completed,DATAWH,Data Warehouse,TRAINING,Yes,Complete the annual training in the learning platform.
+Manager approval,DATAWH,Data Warehouse,MANAGER_APPROVAL,Yes,Ask your manager to approve the request.
+Multi-factor authentication registered,SPO_OWNER,SharePoint Site Owner,MFA,Yes,Register MFA in your account security settings.
+Security awareness training completed,SPO_OWNER,SharePoint Site Owner,TRAINING,Yes,Complete the annual training in the learning platform.
+Multi-factor authentication registered,PP_MAKER,Power Platform Environment Maker,MFA,Yes,Register MFA in your account security settings.
+Security awareness training completed,PP_MAKER,Power Platform Environment Maker,TRAINING,Yes,Complete the annual training in the learning platform.
+Compliant device,PP_MAKER,Power Platform Environment Maker,DEVICE_COMPLIANT,Yes,Enroll the device and resolve compliance issues.
